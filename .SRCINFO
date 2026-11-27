@@ -1,0 +1,30 @@
+pkgbase = cros-libnet-base
+	pkgdesc = ChromiumOS network primitive library (libnet-base)
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/net-base
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = cros-common-mk
+	makedepends = git
+	makedepends = gn
+	makedepends = lld
+	makedepends = llvm
+	makedepends = compiler-rt
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = python
+	depends = cros-libchrome
+	depends = cros-libbrillo
+	depends = gcc-libs
+	depends = glibc
+	depends = c-ares
+	depends = cros-minijail
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2.git#branch=main
+	source = 0001-fix-ares-getsock-deprecation.patch
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = cros-libnet-base

@@ -1,0 +1,13 @@
+--- a/ares_interface.cc
++++ b/ares_interface.cc
+@@ -51,7 +51,10 @@
+ int AresInterface::getsock(ares_channel channel,
+                            ares_socket_t* socks,
+                            int numsocks) {
++#pragma clang diagnostic push
++#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+   return ares_getsock(channel, socks, numsocks);
++#pragma clang diagnostic pop
+ }
+ 
+ void AresInterface::process_fd(ares_channel channel,
