@@ -2,7 +2,7 @@
 
 pkgname=cros-libnet-base
 pkgver=0.0.1
-pkgrel=1
+pkgrel=2
 pkgdesc='ChromiumOS network primitive library (libnet-base)'
 arch=('x86_64')
 url='https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/net-base'
